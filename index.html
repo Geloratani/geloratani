@@ -1117,6 +1117,9 @@ button:not(.btn){box-shadow:0 2px 0 rgba(0,0,0,.14),0 3px 6px rgba(0,0,0,.07);}
 <div class="app-footer" id="appFooter"><div id="appFooterContent"></div><div class="app-footer-meta"><strong id="footerStoreName">TOKO MARKETPLACE</strong><span class="footer-dev-sep" id="footerDeveloperSep">•</span><span class="app-footer-developer-inline" id="footerDeveloper"><span>Deployment:</span><strong id="footerDeveloperName">Daneva.studio</strong><a id="footerDeveloperWA" href="https://wa.me/6283198740074?text=Halo%20Bapak.%20Saya%20ingin%20berkonsultasi%20berkaitan%20aplikasi.%20Trimakasih." target="_blank" rel="noopener">6283198740074</a></span><span id="footerAddress">Jl. Mr. P.S No. 13, Rowosari, Kendal</span><span>• © 2026</span></div></div>
 </main></div></div>
 <script>
+// Global money helper: shared by all classic scripts and IIFEs.
+var money2 = window.money2 || function(v){var x=Number(v);if(!Number.isFinite(x))return 0;return Math.round((x+Number.EPSILON)*100)/100;};
+window.money2 = money2;
 const SUPABASE_URL='https://zkjvakvavxfxkbtzdezm.supabase.co';
 const SUPABASE_ANON_KEY='sb_publishable_-0n8rVgPH_PSwsACJl0oSg_zKkLDIlL';
 let supabaseClient;
